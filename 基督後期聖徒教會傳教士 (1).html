@@ -1,0 +1,2069 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="artifact-type" content="narrative">
+  <meta name="design-style" content="briefing">
+  <title>騎單車的白襯衫使徒：耶穌基督後期聖徒教會與在台七十年深度解析</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;500;600&family=Noto+Sans+TC:wght@400;500;600;700&family=Noto+Serif+TC:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&display=swap" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.5.1/dist/chart.umd.min.js"></script>
+  <script src="https://unpkg.com/lucide@1.43.0/dist/umd/lucide.min.js"></script>
+
+  <style>
+    :root {
+      color-scheme: light;
+
+      /* Page and surfaces: warm stone-white paper (Briefing) */
+      --background: #faf9f5;
+      --surface-container-low: #ffffff;
+      --surface-container: #f1efe8;
+      --surface-container-high: #e6e2d6;
+
+      /* Ink */
+      --on-surface: #17181a;
+      --on-surface-variant: #56585c;
+
+      /* Rules */
+      --outline: #17181a;
+      --outline-variant: #dedad0;
+      --border-subtle: #c8c4b8;
+
+      /* Accents */
+      --primary: #17181a;
+      --on-primary: #faf9f5;
+      --primary-container: #f2b705;
+      --on-primary-container: #17181a;
+      --secondary: #1f4e5f;
+      --secondary-soft: #e6eff2;
+      --tertiary: #785008;
+      --tag-bg: #f5e6c4;
+      --error: #b42318;
+      --on-error: #ffffff;
+      --error-soft: #fbeae8;
+
+      /* Semantic */
+      --positive: #2b6e52;
+      --positive-soft: #e6f2ec;
+      --warning: #b37400;
+      --focus: #1f4e5f;
+
+      /* Data series */
+      --data-1: #1f4e5f;
+      --data-2: #d99000;
+      --data-3: #2b6e52;
+      --data-4: #b84a39;
+      --data-context: #c4bfb2;
+
+      /* Fonts */
+      --font-headline: 'Noto Serif TC', 'Source Serif 4', serif;
+      --font-body: 'Noto Sans TC', 'Plus Jakarta Sans', sans-serif;
+      --font-label: 'Geist Mono', 'Noto Sans TC', monospace;
+
+      /* Shape */
+      --rounded: 0.25rem;
+      --rounded-lg: 0.375rem;
+      --rounded-full: 0.25rem;
+      --badge-radius: 2px;
+
+      /* Style effects */
+      --section-rule: 1.5px solid var(--outline);
+      --card-border: 1px solid var(--outline-variant);
+      --heading-tracking: -0.02em;
+      --label-tracking: 0.08em;
+
+      /* Type scale (Narrative) */
+      --display-size: clamp(2.15rem, 1.35rem + 3.2vw, 3.65rem);
+      --headline-size: clamp(1.55rem, 1.2rem + 1.5vw, 2.25rem);
+      --subhead-size: clamp(1.125rem, 1.02rem + 0.5vw, 1.375rem);
+      --body-size: clamp(1rem, 0.96rem + 0.2vw, 1.09375rem);
+      --label-size: clamp(0.75rem, 0.72rem + 0.12vw, 0.8125rem);
+
+      /* Spacing scale (4pt base) */
+      --space-xs: 0.25rem;
+      --space-sm: 0.5rem;
+      --space-md: 1rem;
+      --space-lg: 1.5rem;
+      --space-xl: 2.5rem;
+      --space-2xl: 4rem;
+      --space-3xl: 5.5rem;
+
+      /* Motion */
+      --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+      --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+      --dur-micro: 120ms;
+      --dur-short: 220ms;
+      --dur-long: 420ms;
+    }
+
+    /* Base reset */
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    html, body {
+      overflow-x: clip;
+      margin: 0;
+      padding: 0;
+      background-color: var(--background);
+      color: var(--on-surface);
+      font-family: var(--font-body);
+      font-size: var(--body-size);
+      line-height: 1.7;
+      -webkit-font-smoothing: antialiased;
+    }
+    header { position: static !important; }
+    button, input, select, textarea { font-family: inherit; }
+
+    :focus-visible {
+      outline: 3px solid var(--focus);
+      outline-offset: 2px;
+    }
+
+    .page-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr);
+      gap: var(--space-2xl);
+      padding: var(--space-lg) var(--space-lg) var(--space-3xl);
+      max-width: 1180px;
+      margin: 0 auto;
+      overflow: hidden;
+    }
+    .page-grid * { min-width: 0; }
+
+    /* Briefing Dossier Header & Section Bar */
+    .dossier-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--space-sm);
+      border-bottom: var(--section-rule);
+      padding-bottom: var(--space-sm);
+      margin-bottom: var(--space-lg);
+    }
+    .dossier-bar-left {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: var(--space-sm);
+    }
+    .dossier-pill {
+      background: var(--primary-container);
+      color: var(--on-primary-container);
+      font-family: var(--font-label);
+      font-weight: 700;
+      font-size: 0.72rem;
+      letter-spacing: var(--label-tracking);
+      text-transform: uppercase;
+      padding: 0.2rem 0.55rem;
+      border-radius: var(--badge-radius);
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+    }
+    .dossier-meta {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      color: var(--on-surface-variant);
+      letter-spacing: 0.02em;
+    }
+
+    .hero-header {
+      padding-top: var(--space-sm);
+      border-bottom: 1px solid var(--outline-variant);
+      padding-bottom: var(--space-xl);
+    }
+    .hero-title {
+      font-family: var(--font-headline);
+      font-weight: 700;
+      font-size: var(--display-size);
+      line-height: 1.18;
+      letter-spacing: var(--heading-tracking);
+      color: var(--on-surface);
+      margin: 0 0 var(--space-md);
+      max-width: 24ch;
+    }
+    .standfirst {
+      font-family: var(--font-body);
+      font-weight: 600;
+      font-size: var(--subhead-size);
+      line-height: 1.55;
+      color: var(--secondary);
+      margin: 0 0 var(--space-lg);
+      max-width: 58ch;
+    }
+
+    /* Quick Jump Index Bar */
+    .index-nav {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(210px, 100%), 1fr));
+      gap: var(--space-sm);
+      margin-top: var(--space-lg);
+    }
+    .index-link {
+      display: flex;
+      align-items: flex-start;
+      gap: var(--space-sm);
+      padding: var(--space-sm) var(--space-md);
+      background: var(--surface-container-low);
+      border: var(--card-border);
+      border-radius: var(--rounded-lg);
+      text-decoration: none;
+      color: var(--on-surface);
+      transition: background-color var(--dur-short) var(--ease-out), border-color var(--dur-short) var(--ease-out);
+      min-height: 44px;
+    }
+    .index-link:hover {
+      background: var(--surface-container);
+      border-color: var(--outline);
+    }
+    .index-num {
+      font-family: var(--font-label);
+      font-weight: 600;
+      font-size: var(--label-size);
+      color: var(--secondary);
+      background: var(--surface-container);
+      padding: 0.15rem 0.4rem;
+      border-radius: var(--badge-radius);
+      flex-shrink: 0;
+      margin-top: 0.15rem;
+    }
+    .index-link-text strong {
+      display: block;
+      font-size: 0.9375rem;
+      font-weight: 700;
+      line-height: 1.35;
+    }
+    .index-link-text span {
+      display: block;
+      font-size: 0.8125rem;
+      color: var(--on-surface-variant);
+      line-height: 1.4;
+    }
+
+    /* KPI Figure Strip */
+    .kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(220px, 100%), 1fr));
+      gap: var(--space-md);
+      margin-top: var(--space-xl);
+    }
+    .figure-card {
+      background: var(--surface-container-low);
+      border: var(--card-border);
+      border-radius: var(--rounded-lg);
+      padding: var(--space-md) var(--space-lg);
+    }
+    .figure-card .kicker {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      font-weight: 600;
+      color: var(--on-surface-variant);
+      display: block;
+      margin-bottom: var(--space-xs);
+    }
+    .figure-card .value {
+      font-family: var(--font-headline);
+      font-weight: 700;
+      font-size: clamp(1.65rem, 1.3rem + 1.1vw, 2.2rem);
+      font-variant-numeric: lining-nums tabular-nums;
+      line-height: 1.15;
+      color: var(--on-surface);
+      margin-bottom: var(--space-xs);
+    }
+    .figure-card .caption {
+      font-size: 0.84rem;
+      color: var(--on-surface-variant);
+      line-height: 1.45;
+      margin: 0;
+    }
+
+    /* Section Layout */
+    .dossier-section {
+      scroll-margin-top: var(--space-lg);
+    }
+    .section-head-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.35fr) minmax(0, 0.9fr);
+      gap: var(--space-xl);
+      align-items: end;
+      margin-bottom: var(--space-xl);
+    }
+    .section-title {
+      font-family: var(--font-headline);
+      font-weight: 700;
+      font-size: var(--headline-size);
+      line-height: 1.24;
+      letter-spacing: var(--heading-tracking);
+      color: var(--on-surface);
+      margin: 0 0 var(--space-sm);
+    }
+    .section-lead {
+      font-size: var(--body-size);
+      color: var(--on-surface-variant);
+      margin: 0;
+      max-width: 62ch;
+    }
+
+    /* Aside Callout Box */
+    .aside-box {
+      background: var(--surface-container);
+      border-top: var(--section-rule);
+      padding: var(--space-md) var(--space-lg);
+      border-radius: 0 0 var(--rounded-lg) var(--rounded-lg);
+    }
+    .aside-box-title {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      font-weight: 700;
+      color: var(--tertiary);
+      margin: 0 0 var(--space-xs);
+      display: flex;
+      align-items: center;
+      gap: 0.4rem;
+    }
+    .aside-box p {
+      margin: 0;
+      font-size: 0.92rem;
+      line-height: 1.6;
+      color: var(--on-surface);
+    }
+
+    /* Buttons & Filter Pills */
+    .btn-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-sm);
+      align-items: center;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.4rem;
+      min-height: 44px;
+      padding: 0.5rem 1rem;
+      border-radius: var(--rounded);
+      font-weight: 600;
+      font-size: 0.92rem;
+      cursor: pointer;
+      border: 1px solid var(--border-subtle);
+      background: var(--surface-container-low);
+      color: var(--on-surface);
+      transition: background-color var(--dur-micro) var(--ease-out), color var(--dur-micro) var(--ease-out), border-color var(--dur-micro) var(--ease-out);
+    }
+    .btn:hover {
+      background: var(--surface-container-high);
+      border-color: var(--outline);
+    }
+    .btn.is-active,
+    .btn-primary {
+      background: var(--primary);
+      color: var(--on-primary);
+      border-color: var(--primary);
+    }
+    .btn.is-active:hover,
+    .btn-primary:hover {
+      background: var(--secondary);
+      border-color: var(--secondary);
+    }
+    .btn-gold {
+      background: var(--primary-container);
+      color: var(--on-primary-container);
+      border-color: var(--outline);
+    }
+    .btn-gold:hover {
+      background: var(--surface-container-high);
+    }
+
+    .tag-chip {
+      display: inline-block;
+      background: var(--tag-bg);
+      color: var(--tertiary);
+      font-family: var(--font-label);
+      font-weight: 600;
+      font-size: 0.75rem;
+      padding: 0.15rem 0.5rem;
+      border-radius: var(--rounded);
+    }
+    .tag-chip.is-positive {
+      background: var(--positive-soft);
+      color: var(--positive);
+    }
+    .tag-chip.is-slate {
+      background: var(--secondary-soft);
+      color: var(--secondary);
+    }
+    .tag-chip.is-error {
+      background: var(--error-soft);
+      color: var(--error);
+    }
+
+    /* Section 1: Name Toggle & Doctrine Split */
+    .split-2 {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr);
+      gap: var(--space-lg);
+      align-items: start;
+    }
+    .split-equal {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: var(--space-lg);
+    }
+    .panel-card {
+      background: var(--surface-container-low);
+      border: var(--card-border);
+      border-radius: var(--rounded-lg);
+      padding: var(--space-lg);
+    }
+    .panel-title {
+      font-family: var(--font-headline);
+      font-weight: 700;
+      font-size: 1.25rem;
+      line-height: 1.35;
+      margin: 0 0 var(--space-sm);
+      color: var(--on-surface);
+    }
+    .prose-block {
+      max-width: 65ch;
+      margin: 0 0 var(--space-md);
+      color: var(--on-surface);
+    }
+
+    .name-compare-box {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: var(--space-md);
+      margin-top: var(--space-md);
+    }
+    .name-option {
+      border: var(--card-border);
+      border-radius: var(--rounded-lg);
+      padding: var(--space-md);
+      background: var(--background);
+      transition: background-color var(--dur-short) var(--ease-out), box-shadow var(--dur-short) var(--ease-out);
+    }
+    .name-option.is-highlighted {
+      background: var(--surface-container-low);
+      box-shadow: inset 0 0 0 2px var(--secondary);
+    }
+
+    .doctrine-list {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-sm);
+    }
+    .doctrine-tab {
+      width: 100%;
+      text-align: left;
+      background: var(--surface-container-low);
+      border: var(--card-border);
+      border-radius: var(--rounded-lg);
+      padding: var(--space-md);
+      cursor: pointer;
+      display: flex;
+      align-items: flex-start;
+      gap: var(--space-md);
+      min-height: 44px;
+      transition: background-color var(--dur-micro) var(--ease-out), box-shadow var(--dur-micro) var(--ease-out);
+    }
+    .doctrine-tab:hover {
+      background: var(--surface-container);
+    }
+    .doctrine-tab.is-active {
+      background: var(--surface-container-low);
+      box-shadow: inset 4px 0 0 0 var(--primary-container), 0 0 0 1px var(--outline);
+    }
+    .doctrine-tab-title {
+      font-weight: 700;
+      font-size: 1rem;
+      color: var(--on-surface);
+      display: block;
+      margin-bottom: 0.2rem;
+    }
+    .doctrine-tab-sub {
+      font-size: 0.85rem;
+      color: var(--on-surface-variant);
+      display: block;
+    }
+
+    .doctrine-detail {
+      background: var(--surface-container-low);
+      border: var(--card-border);
+      border-top: 3px solid var(--secondary);
+      border-radius: var(--rounded-lg);
+      padding: var(--space-xl);
+    }
+    .doctrine-detail-quote {
+      background: var(--surface-container);
+      border-left: 3px solid var(--primary-container);
+      padding: var(--space-md);
+      margin: var(--space-md) 0;
+      font-size: 0.94rem;
+      line-height: 1.65;
+    }
+
+    /* Tables */
+    .dossier-table-wrap {
+      overflow-x: auto;
+      background: var(--surface-container-low);
+      border: var(--card-border);
+      border-radius: var(--rounded-lg);
+      padding: var(--space-md) var(--space-lg);
+    }
+    table.dossier-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.92rem;
+    }
+    table.dossier-table th {
+      text-align: left;
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      font-weight: 700;
+      color: var(--on-surface-variant);
+      padding: var(--space-sm) var(--space-sm);
+      border-bottom: var(--section-rule);
+    }
+    table.dossier-table td {
+      padding: var(--space-sm) var(--space-sm);
+      border-bottom: 1px solid var(--outline-variant);
+      vertical-align: top;
+      line-height: 1.55;
+    }
+    table.dossier-table tr:last-child td {
+      border-bottom: none;
+    }
+    .num-cell {
+      font-family: var(--font-label);
+      font-variant-numeric: tabular-nums;
+      font-weight: 600;
+      text-align: right;
+      white-space: nowrap;
+    }
+
+    /* Section 2: Taiwan History Timeline & Chart */
+    .timeline-controls {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(210px, 100%), 1fr));
+      gap: var(--space-sm);
+      margin-bottom: var(--space-lg);
+    }
+    .era-btn {
+      text-align: left;
+      padding: var(--space-md);
+      background: var(--surface-container-low);
+      border: var(--card-border);
+      border-radius: var(--rounded-lg);
+      cursor: pointer;
+      min-height: 44px;
+      transition: background-color var(--dur-micro) var(--ease-out), box-shadow var(--dur-micro) var(--ease-out);
+    }
+    .era-btn:hover {
+      background: var(--surface-container);
+    }
+    .era-btn.is-active {
+      background: var(--primary);
+      color: var(--on-primary);
+      border-color: var(--primary);
+    }
+    .era-btn .era-years {
+      font-family: var(--font-label);
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: var(--tertiary);
+      display: block;
+      margin-bottom: 0.2rem;
+    }
+    .era-btn.is-active .era-years {
+      color: var(--primary-container);
+    }
+    .era-btn .era-name {
+      font-weight: 700;
+      font-size: 0.98rem;
+      display: block;
+    }
+
+    .timeline-events-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(260px, 100%), 1fr));
+      gap: var(--space-md);
+    }
+    .milestone-card {
+      background: var(--surface-container-low);
+      border: var(--card-border);
+      border-radius: var(--rounded-lg);
+      padding: var(--space-md) var(--space-lg);
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-xs);
+    }
+    .milestone-date {
+      font-family: var(--font-label);
+      font-weight: 700;
+      font-size: 0.82rem;
+      color: var(--secondary);
+    }
+    .milestone-title {
+      font-family: var(--font-headline);
+      font-weight: 700;
+      font-size: 1.08rem;
+      margin: 0;
+      color: var(--on-surface);
+    }
+    .milestone-desc {
+      font-size: 0.92rem;
+      line-height: 1.6;
+      color: var(--on-surface-variant);
+      margin: 0;
+    }
+
+    .chart-box {
+      position: relative;
+      width: 100%;
+      min-height: 310px;
+      margin-top: var(--space-md);
+    }
+
+    /* Section 3: Missionary Schedule & Life */
+    .schedule-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
+      gap: var(--space-lg);
+      align-items: start;
+    }
+    .schedule-list {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-xs);
+    }
+    .schedule-slot {
+      display: grid;
+      grid-template-columns: 112px minmax(0, 1fr) auto;
+      gap: var(--space-md);
+      align-items: center;
+      text-align: left;
+      padding: 0.75rem var(--space-md);
+      background: var(--surface-container-low);
+      border: var(--card-border);
+      border-radius: var(--rounded);
+      cursor: pointer;
+      min-height: 48px;
+      transition: background-color var(--dur-micro) var(--ease-out), box-shadow var(--dur-micro) var(--ease-out);
+    }
+    .schedule-slot:hover {
+      background: var(--surface-container);
+    }
+    .schedule-slot.is-active {
+      background: var(--surface-container-low);
+      box-shadow: inset 4px 0 0 0 var(--secondary), 0 0 0 1px var(--secondary);
+    }
+    .slot-time {
+      font-family: var(--font-label);
+      font-weight: 700;
+      font-size: 0.84rem;
+      color: var(--secondary);
+      white-space: nowrap;
+    }
+    .slot-label {
+      font-weight: 600;
+      font-size: 0.95rem;
+      color: var(--on-surface);
+    }
+
+    .card-grid-3 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(270px, 100%), 1fr));
+      gap: var(--space-md);
+    }
+
+    .phrase-box {
+      background: var(--surface-container);
+      border-radius: var(--rounded-lg);
+      padding: var(--space-lg);
+      border: var(--card-border);
+    }
+    .phrase-display {
+      background: var(--surface-container-low);
+      border: var(--card-border);
+      border-radius: var(--rounded);
+      padding: var(--space-md) var(--space-lg);
+      margin-top: var(--space-md);
+    }
+    .phrase-zh {
+      font-family: var(--font-headline);
+      font-size: 1.35rem;
+      font-weight: 700;
+      margin: 0 0 var(--space-xs);
+      color: var(--on-surface);
+    }
+    .phrase-pinyin {
+      font-family: var(--font-label);
+      font-size: 0.85rem;
+      color: var(--secondary);
+      margin: 0 0 var(--space-sm);
+    }
+
+    /* Section 4: Myth Busting Interactive Cards */
+    .myth-toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: var(--space-md);
+      margin-bottom: var(--space-lg);
+    }
+    .myth-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(330px, 100%), 1fr));
+      gap: var(--space-lg);
+    }
+    .myth-card {
+      background: var(--surface-container-low);
+      border: var(--card-border);
+      border-radius: var(--rounded-lg);
+      padding: var(--space-lg);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: var(--space-md);
+    }
+    .myth-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: var(--space-sm);
+    }
+    .myth-question {
+      font-family: var(--font-headline);
+      font-weight: 700;
+      font-size: 1.15rem;
+      line-height: 1.4;
+      margin: var(--space-xs) 0 0;
+      color: var(--on-surface);
+    }
+    .myth-rumor {
+      font-size: 0.9rem;
+      color: var(--on-surface-variant);
+      background: var(--surface-container);
+      padding: var(--space-sm) var(--space-md);
+      border-radius: var(--rounded);
+      margin: 0;
+    }
+    .myth-answer {
+      border-top: 1px solid var(--outline-variant);
+      padding-top: var(--space-md);
+      font-size: 0.93rem;
+      line-height: 1.65;
+      color: var(--on-surface);
+    }
+    .myth-answer.is-hidden {
+      display: none;
+    }
+    .myth-verdict {
+      font-weight: 700;
+      color: var(--positive);
+      display: block;
+      margin-bottom: var(--space-xs);
+    }
+
+    /* Footer Sources */
+    .sources-footer {
+      border-top: var(--section-rule);
+      padding-top: var(--space-xl);
+      margin-top: var(--space-lg);
+    }
+    .sources-list {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr));
+      gap: var(--space-sm) var(--space-xl);
+      padding-left: 1.25rem;
+      margin: var(--space-md) 0 0;
+      font-size: 0.86rem;
+      color: var(--on-surface-variant);
+      line-height: 1.6;
+    }
+
+    /* Reveal animation */
+    .reveal-item {
+      opacity: 0;
+      transform: translateY(10px);
+      transition: opacity var(--dur-long) var(--ease-out), transform var(--dur-long) var(--ease-out);
+    }
+    .reveal-item.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Responsive adjustments */
+    @media (max-width: 860px) {
+      .section-head-grid,
+      .split-2,
+      .split-equal,
+      .schedule-grid,
+      .name-compare-box {
+        grid-template-columns: 1fr;
+      }
+    }
+    @media (max-width: 640px) {
+      .page-grid {
+        padding: var(--space-md) var(--space-md) var(--space-2xl);
+        gap: var(--space-xl);
+      }
+      .schedule-slot {
+        grid-template-columns: 1fr;
+        gap: var(--space-xs);
+      }
+      .doctrine-detail,
+      .panel-card,
+      .figure-card,
+      .myth-card {
+        padding: var(--space-md);
+      }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+      }
+      .reveal-item {
+        opacity: 1;
+        transform: none;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="page-grid">
+
+    <!-- OPENING HERO DOSSIER -->
+    <header class="hero-header">
+      <div class="dossier-bar">
+        <div class="dossier-bar-left">
+          <span class="dossier-pill">DOSSIER · TW-LDS</span>
+          <span class="dossier-meta">跨文化宗教田野解析 · 1956–2026</span>
+        </div>
+        <span class="dossier-meta">4 大核心單元 · 互動圖解與迷思查證</span>
+      </div>
+
+      <h1 class="hero-title">騎單車的白襯衫使徒：認識耶穌基督後期聖徒教會與在台七十年</h1>
+      <p class="standfirst">
+        在台灣街頭，穿白襯衫、深色西裝褲、胸前別著黑底白字名牌、兩人一組騎單車穿梭巷弄的年輕人，是許多人熟悉的風景。這份專題報告整理官方統計、歷史檔案與台灣田野訪談，完整拆解他們的信仰本質、七十年來台歷程、高紀律日常，以及社會最常誤解的五大迷思。
+      </p>
+
+      <nav class="index-nav" aria-label="四大主題快速導覽">
+        <a class="index-link" href="#sec-about">
+          <span class="index-num">01</span>
+          <div class="index-link-text">
+            <strong>關於「摩門教」</strong>
+            <span>正名沿革、核心信仰與聖殿教義</span>
+          </div>
+        </a>
+        <a class="index-link" href="#sec-history">
+          <span class="index-num">02</span>
+          <div class="index-link-text">
+            <strong>來台灣的歷史</strong>
+            <span>1956 四川號抵台與在地文化影響</span>
+          </div>
+        </a>
+        <a class="index-link" href="#sec-missionary">
+          <span class="index-num">03</span>
+          <div class="index-link-text">
+            <strong>關於傳教士</strong>
+            <span>自費機制、作息表與語言煉獄</span>
+          </div>
+        </a>
+        <a class="index-link" href="#sec-myths">
+          <span class="index-num">04</span>
+          <div class="index-link-text">
+            <strong>迷思與真相解惑</strong>
+            <span>邪教疑慮、多妻制廢除與經典關係</span>
+          </div>
+        </a>
+      </nav>
+
+      <div class="kpi-grid">
+        <div class="figure-card">
+          <span class="kicker">2025 GLOBAL MEMBERSHIP</span>
+          <div class="value">17,887,212</div>
+          <p class="caption">截至 2025 年底全球總成員數；當年度新受洗歸信者達 385,490 人</p>
+        </div>
+        <div class="figure-card">
+          <span class="kicker">MISSIONARY FORCE (2026 MID-YEAR)</span>
+          <div class="value">88,500</div>
+          <p class="caption">全球全職傳教士人數，另有 5,916 位資深與 4,584 位青年服務傳教士</p>
+        </div>
+        <div class="figure-card">
+          <span class="kicker">ARRIVAL IN TAIWAN</span>
+          <div class="value">1956.06.04</div>
+          <p class="caption">首批 4 位傳教士搭「四川號」自香港抵台，展開跨語系宣教</p>
+        </div>
+        <div class="figure-card">
+          <span class="kicker">TAIWAN GROWTH MILESTONE</span>
+          <div class="value">45,000+</div>
+          <p class="caption">來台五十週年（2006 年）全台突破信徒數，當時約 480 位傳教士駐台</p>
+        </div>
+      </div>
+    </header>
+
+    <!-- SECTION 01: 關於摩門教 -->
+    <section id="sec-about" class="dossier-section reveal-item">
+      <div class="dossier-bar">
+        <div class="dossier-bar-left">
+          <span class="dossier-pill">SECTION 01</span>
+          <span class="dossier-meta">IDENTITY, DOCTRINE &amp; GLOBAL SCALE</span>
+        </div>
+        <span class="dossier-meta">教會正名與信仰體系</span>
+      </div>
+
+      <div class="section-head-grid">
+        <div>
+          <h2 class="section-title">我們不是「摩門教」：一個以耶穌基督為名、強調永恆家庭的復興教會</h2>
+          <p class="section-lead">
+            「摩門教」或「摩爾門教」其實是外界沿用百年的綽號，源於教會重要經典之一《摩爾門經》。教會於 1830 年 4 月 6 日由約瑟·斯密在美國紐約州菲也特正式創立，總部現設於猶他州鹽湖城，主張自己是主耶穌基督復興的原始教會。
+          </p>
+        </div>
+        <aside class="aside-box">
+          <h3 class="aside-box-title"><i data-lucide="bookmark" width="15" height="15"></i> 2001 年正名公文</h3>
+          <p>
+            教會於 2001 年 2 月 23 日發布正式公文，要求對外儘可能使用啟示全名「耶穌基督後期聖徒教會」，強調「我們是救主耶穌基督的信徒與跟隨者」。簡稱可稱「教會」或「耶穌基督的教會」，信徒則稱為「後期聖徒」。
+          </p>
+        </aside>
+      </div>
+
+      <!-- Interactive Name Switcher -->
+      <div class="panel-card" style="margin-bottom: var(--space-lg);">
+        <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: var(--space-md);">
+          <div>
+            <h3 class="panel-title" style="margin-bottom: 0.25rem;">名稱辨析互動切換：俗稱 vs. 啟示全名</h3>
+            <p style="margin: 0; font-size: 0.92rem; color: var(--on-surface-variant);">切換檢視教會對不同稱謂的立場與背後神學意涵。</p>
+          </div>
+          <div class="btn-row" role="group" aria-label="名稱辨析切換">
+            <button type="button" class="btn is-active" id="btn-name-official" onclick="selectNameMode('official')">正式全名與定位</button>
+            <button type="button" class="btn" id="btn-name-nickname" onclick="selectNameMode('nickname')">為何避免「摩門教」</button>
+          </div>
+        </div>
+        <div class="name-compare-box" id="name-compare-box">
+          <div class="name-option is-highlighted" id="name-card-official">
+            <span class="tag-chip is-positive">建議使用 · 官方正式全名</span>
+            <h4 style="margin: var(--space-sm) 0 var(--space-xs); font-family: var(--font-headline); font-size: 1.15rem;">耶穌基督後期聖徒教會</h4>
+            <p style="margin: 0; font-size: 0.92rem; color: var(--on-surface-variant); line-height: 1.6;">
+              英文全名為 The Church of Jesus Christ of Latter-day Saints（常簡寫為 LDS，但公文亦不鼓勵以「LDS 教會」簡稱）。「後期聖徒」指耶穌基督在末後時代（近代）復興的基督門徒社群。
+            </p>
+          </div>
+          <div class="name-option" id="name-card-nickname">
+            <span class="tag-chip">外界俗稱 · 易生誤解</span>
+            <h4 style="margin: var(--space-sm) 0 var(--space-xs); font-family: var(--font-headline); font-size: 1.15rem;">摩門教 / 摩爾門教（Mormon）</h4>
+            <p style="margin: 0; font-size: 0.92rem; color: var(--on-surface-variant); line-height: 1.6;">
+              「摩爾門」是古代美洲一位先知與歷史編輯者的名字，並非神祇。使徒烏克斯（Dallin H. Oaks）曾坦言：「我不介意個人被稱為摩門，但我不想聽到我是屬於『摩門教會』的。」因為這會遮蔽教會以耶穌基督為中心的事實。
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Interactive 4 Core Doctrines Explorer -->
+      <div class="split-2" style="margin-bottom: var(--space-lg);">
+        <div>
+          <h3 class="panel-title">核心信仰與教義互動導覽（點選閱讀）</h3>
+          <div class="doctrine-list" role="tablist" aria-label="核心信仰項目">
+            <button type="button" class="doctrine-tab is-active" id="doc-tab-0" onclick="selectDoctrine(0)">
+              <span class="index-num">01</span>
+              <div>
+                <span class="doctrine-tab-title">神愛兒女與耶穌基督的贖罪</span>
+                <span class="doctrine-tab-sub">信仰核心：救恩計畫與基督中心論</span>
+              </div>
+            </button>
+            <button type="button" class="doctrine-tab" id="doc-tab-1" onclick="selectDoctrine(1)">
+              <span class="index-num">02</span>
+              <div>
+                <span class="doctrine-tab-title">永恆家庭與幸福計畫</span>
+                <span class="doctrine-tab-sub">死亡不是終點：聖殿印證與代代連結</span>
+              </div>
+            </button>
+            <button type="button" class="doctrine-tab" id="doc-tab-2" onclick="selectDoctrine(2)">
+              <span class="index-num">03</span>
+              <div>
+                <span class="doctrine-tab-title">活著的先知與近代復興</span>
+                <span class="doctrine-tab-sub">持續啟示：十二使徒與聖職權柄</span>
+              </div>
+            </button>
+            <button type="button" class="doctrine-tab" id="doc-tab-3" onclick="selectDoctrine(3)">
+              <span class="index-num">04</span>
+              <div>
+                <span class="doctrine-tab-title">終身教育、自立原則與家譜事工</span>
+                <span class="doctrine-tab-sub">台灣實踐：兼顧屬靈與屬世的家庭教育</span>
+              </div>
+            </button>
+          </div>
+        </div>
+
+        <article class="doctrine-detail" id="doctrine-detail-panel" aria-live="polite">
+          <!-- Populated by JS -->
+        </article>
+      </div>
+
+      <!-- Global Scale Table + Chapel vs Temple -->
+      <div class="split-equal">
+        <div class="dossier-table-wrap">
+          <span class="tag-chip is-slate" style="margin-bottom: var(--space-sm);">2025 STATISTICAL REPORT</span>
+          <h3 class="panel-title">全球組織與規模數據（截至 2025 年底）</h3>
+          <table class="dossier-table">
+            <thead>
+              <tr>
+                <th>統計項目</th>
+                <th style="text-align: right;">官方數量</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>全球總成員數（Total Membership）</td>
+                <td class="num-cell">17,887,212</td>
+              </tr>
+              <tr>
+                <td>2025 年新受洗歸信者</td>
+                <td class="num-cell">385,490</td>
+              </tr>
+              <tr>
+                <td>2025 年新記錄兒童數</td>
+                <td class="num-cell">91,835</td>
+              </tr>
+              <tr>
+                <td>支會與分會（Wards and Branches）</td>
+                <td class="num-cell">32,046</td>
+              </tr>
+              <tr>
+                <td>支聯會（Stakes） / 區會（Districts）</td>
+                <td class="num-cell">3,695 / 488</td>
+              </tr>
+              <tr>
+                <td>全球傳道部（Missions）</td>
+                <td class="num-cell">451</td>
+              </tr>
+              <tr>
+                <td>聖殿（運作中 / 整修中 / 已宣布或興建中）</td>
+                <td class="num-cell">204 / 7 / 172</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="dossier-table-wrap">
+          <span class="tag-chip" style="margin-bottom: var(--space-sm);">ARCHITECTURE &amp; WORSHIP</span>
+          <h3 class="panel-title">聚會所（教堂）vs. 聖殿：功能有何不同？</h3>
+          <table class="dossier-table">
+            <thead>
+              <tr>
+                <th>比較維度</th>
+                <th>一般教堂（Chapel）</th>
+                <th>聖殿（Temple）</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>開放對象</td>
+                <td>對所有人公開，歡迎非教友每週日自由參加崇拜與英文班。</td>
+                <td>建造完成時曾開放民眾參觀；奉獻後僅限遵守誡命、配稱的成員進入。</td>
+              </tr>
+              <tr>
+                <td>主要功能</td>
+                <td>主日聖餐聚會、主日學、婦女會、青年與家庭社區活動。</td>
+                <td>執行永恆婚姻「印證」與為已逝祖先進行代理洗禮等最神聖教儀。</td>
+              </tr>
+              <tr>
+                <td>台灣據點</td>
+                <td>遍及全台各縣市（94 年內政部調查登記教會堂共 64 間）。</td>
+                <td>台北聖殿（位於金華街，為東亞與台灣教友重要精神地標）。</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 02: 來台灣的歷史 -->
+    <section id="sec-history" class="dossier-section reveal-item">
+      <div class="dossier-bar">
+        <div class="dossier-bar-left">
+          <span class="dossier-pill">SECTION 02</span>
+          <span class="dossier-meta">TAIWAN CHRONOLOGY · 1956–2026</span>
+        </div>
+        <span class="dossier-meta">來台七十年發展與在地互動</span>
+      </div>
+
+      <div class="section-head-grid">
+        <div>
+          <h2 class="section-title">從「四川號」甲板到島嶼深耕：1956 年起的台灣宣教七十年</h2>
+          <p class="section-lead">
+            1955 年因駐台美軍人員在台聚會，開啟了教會向台灣派遣傳教士的契機。從初期僅有四名不懂中文的年輕人在台北租屋學語，到 1959 年全台土地奉獻、2006 年突破 4 萬 5 千名信徒，這段歷程交織著冷戰地緣政治、台灣中產階級興起與本土化文化對話。
+          </p>
+        </div>
+        <aside class="aside-box">
+          <h3 class="aside-box-title"><i data-lucide="ship" width="15" height="15"></i> 被笑「不可能學會中文」</h3>
+          <p>
+            1956 年首批傳教士航向遠東途中，一位天主教神父得知他們只待兩三年便笑稱：「我學中文六年還很難對話，你們怎麼可能有效教學？」Melvin Fish 長老回答：「我們相信說方言的恩賜。」抵台後，他們每天接受大學教授夫婦一對一輪流授課 10 小時。
+          </p>
+        </aside>
+      </div>
+
+      <!-- Interactive Era Selector -->
+      <div class="timeline-controls" role="tablist" aria-label="台灣發展歷史分期">
+        <button type="button" class="era-btn is-active" id="era-btn-0" onclick="selectEra(0)">
+          <span class="era-years">1921 — 1956</span>
+          <span class="era-name">啟航與拓荒奠基</span>
+        </button>
+        <button type="button" class="era-btn" id="era-btn-1" onclick="selectEra(1)">
+          <span class="era-years">1957 — 1959</span>
+          <span class="era-name">環島拓殖與土地奉獻</span>
+        </button>
+        <button type="button" class="era-btn" id="era-btn-2" onclick="selectEra(2)">
+          <span class="era-years">1960 — 1979</span>
+          <span class="era-name">經典漢譯與組織獨立</span>
+        </button>
+        <button type="button" class="era-btn" id="era-btn-3" onclick="selectEra(3)">
+          <span class="era-years">1980 — 2024</span>
+          <span class="era-name">深耕五十載與宗教版圖</span>
+        </button>
+      </div>
+
+      <div class="timeline-events-grid" id="timeline-events-container" aria-live="polite" style="margin-bottom: var(--space-xl);">
+        <!-- Populated by JS -->
+      </div>
+
+      <!-- Chart + Cultural Impact Lens -->
+      <div class="split-2">
+        <div class="figure-card">
+          <span class="tag-chip is-slate">GROWTH TRAJECTORY</span>
+          <h3 class="panel-title" style="margin-top: var(--space-xs);">台灣教友人數歷史成長趨勢（1958–2006）</h3>
+          <p style="margin: 0; font-size: 0.88rem; color: var(--on-surface-variant);">
+            1979 年後台灣平均每年約有千人受洗；當日本、南韓與香港於 1990 年代成長趨緩時，台灣仍維持相對穩健的擴張。
+          </p>
+          <div class="chart-box">
+            <canvas id="taiwanGrowthChart" aria-label="台灣後期聖徒教友歷史成長折線圖"></canvas>
+          </div>
+          <p style="margin: var(--space-sm) 0 0; font-size: 0.78rem; color: var(--on-surface-variant); font-family: var(--font-label);">
+            資料來源：John Hilton III 歷史研究、Richard Stamps《摩門教傳教士對台灣的文化影響》、台灣光華雜誌 50 週年專題。
+          </p>
+        </div>
+
+        <div class="panel-card">
+          <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: var(--space-sm); margin-bottom: var(--space-md);">
+            <div>
+              <span class="tag-chip">CULTURAL DIALOGUE</span>
+              <h3 class="panel-title" style="margin-top: var(--space-xs); margin-bottom: 0;">台灣社會影響 vs. 本土化張力</h3>
+            </div>
+            <div class="btn-row" role="group" aria-label="文化影響視角切換">
+              <button type="button" class="btn is-active" id="btn-impact-pos" onclick="selectCultureLens('impact')">社會文化貢獻</button>
+              <button type="button" class="btn" id="btn-impact-ten" onclick="selectCultureLens('tension')">本土調適挑戰</button>
+            </div>
+          </div>
+          <div id="culture-lens-panel" aria-live="polite">
+            <!-- Populated by JS -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 03: 關於傳教士 -->
+    <section id="sec-missionary" class="dossier-section reveal-item">
+      <div class="dossier-bar">
+        <div class="dossier-bar-left">
+          <span class="dossier-pill">SECTION 03</span>
+          <span class="dossier-meta">DAILY DISCIPLINE, LANGUAGE &amp; COMPANIONSHIP</span>
+        </div>
+        <span class="dossier-meta">傳教士制度與日常解構</span>
+      </div>
+
+      <div class="section-head-grid">
+        <div>
+          <h2 class="section-title">沒有薪水、兩年不回國：高紀律與跨文化適應的青春訓練</h2>
+          <p class="section-lead">
+            在許多人眼中，傳教士像是永遠微笑的街頭旅人；但在白襯衫與單車背後，是一套精準到半小時為單位的作息制度、形影不離的同伴規範，以及被稱為「語言煉獄」的跨文化高壓適應期。
+          </p>
+        </div>
+        <aside class="aside-box">
+          <h3 class="aside-box-title"><i data-lucide="bike" width="15" height="15"></i> 為什麼在台灣騎腳踏車？</h3>
+          <p>
+            歐美地區因幅員遼闊，傳教士多半開車；但在台灣都市，傳教士負責的傳道區域面積小、巷弄密集，騎腳踏車不但機動方便、節省經費，也更容易與巷口鄰居與路人親切打招呼。
+          </p>
+        </aside>
+      </div>
+
+      <!-- Eligibility & Financial Model 3 Cards -->
+      <div class="card-grid-3" style="margin-bottom: var(--space-xl);">
+        <div class="figure-card">
+          <span class="tag-chip is-slate">ELIGIBILITY · 申請資格</span>
+          <h3 class="panel-title" style="margin-top: var(--space-sm);">自願受邀，而非強迫</h3>
+          <p style="font-size: 0.92rem; color: var(--on-surface-variant); margin: 0 0 var(--space-sm); line-height: 1.6;">
+            教會鼓勵但絕不強迫青年傳教。2012 年起調整年齡門檻：年滿 <strong>18 歲</strong>配稱年輕男子（長老，任期 <strong>24 個月</strong>）與年滿 <strong>19 歲</strong>身心健康年輕女子（姊妹，任期 <strong>18 個月</strong>）可提出申請，另有退休夫婦擔任資深傳教士。
+          </p>
+        </div>
+        <div class="figure-card">
+          <span class="tag-chip">ASSIGNMENT · 啟示指派</span>
+          <h3 class="panel-title" style="margin-top: var(--space-sm);">由先知指派世界各地</h3>
+          <p style="font-size: 0.92rem; color: var(--on-surface-variant); margin: 0 0 var(--space-sm); line-height: 1.6;">
+            申請者無法自己選擇目的地，而是由教會先知與使徒祈禱尋求啟示後指派國別與語系。收到指派書後通常有 4 至 5 個月準備期，護照、簽證與在台公寓皆由教會統籌處理。
+          </p>
+        </div>
+        <div class="figure-card">
+          <span class="tag-chip is-positive">SELF-FUNDED · 自費奉獻</span>
+          <h3 class="panel-title" style="margin-top: var(--space-sm);">完全無薪、每月約九千生活費</h3>
+          <p style="font-size: 0.92rem; color: var(--on-surface-variant); margin: 0 0 var(--space-sm); line-height: 1.6;">
+            許多青年中斷大學學業或辭去工作自費傳教，沒有任何薪水。在台灣服務期間，傳道部每月僅提供約 <strong>新台幣 9,000 元</strong> 的基本生活費支應三餐與日常開銷，且兩年內完全不回國。
+          </p>
+        </div>
+      </div>
+
+      <!-- Interactive 24-hour Schedule + Time Breakdown Chart -->
+      <div class="schedule-grid" style="margin-bottom: var(--space-xl);">
+        <div>
+          <h3 class="panel-title">傳教士一日作息互動時間表（點選時段查看細節）</h3>
+          <div class="schedule-list" role="tablist" aria-label="傳教士每日作息時段">
+            <button type="button" class="schedule-slot is-active" id="slot-btn-0" onclick="selectSchedule(0)">
+              <span class="slot-time">06:30 – 08:00</span>
+              <span class="slot-label">起床、祈禱、運動與早餐</span>
+              <span class="tag-chip">1.5 HR</span>
+            </button>
+            <button type="button" class="schedule-slot" id="slot-btn-1" onclick="selectSchedule(1)">
+              <span class="slot-time">08:00 – 09:00</span>
+              <span class="slot-label">個人經文與福音研讀</span>
+              <span class="tag-chip is-slate">1.0 HR</span>
+            </button>
+            <button type="button" class="schedule-slot" id="slot-btn-2" onclick="selectSchedule(2)">
+              <span class="slot-time">09:00 – 10:30</span>
+              <span class="slot-label">同伴學習與密集中文／台語練習</span>
+              <span class="tag-chip is-slate">1.5 HR</span>
+            </button>
+            <button type="button" class="schedule-slot" id="slot-btn-3" onclick="selectSchedule(3)">
+              <span class="slot-time">10:30 – 17:00</span>
+              <span class="slot-label">外出街頭接觸、敲門與家訪（含午餐）</span>
+              <span class="tag-chip is-positive">6.5 HR</span>
+            </button>
+            <button type="button" class="schedule-slot" id="slot-btn-4" onclick="selectSchedule(4)">
+              <span class="slot-time">17:00 – 21:30</span>
+              <span class="slot-label">晚餐、免費英語班與慕道友課程</span>
+              <span class="tag-chip is-positive">4.5 HR</span>
+            </button>
+            <button type="button" class="schedule-slot" id="slot-btn-5" onclick="selectSchedule(5)">
+              <span class="slot-time">21:30 – 22:30</span>
+              <span class="slot-label">返家檢討、規劃明日行程與就寢</span>
+              <span class="tag-chip">1.0 HR</span>
+            </button>
+          </div>
+        </div>
+
+        <div style="display: flex; flex-direction: column; gap: var(--space-md);">
+          <div class="doctrine-detail" id="schedule-detail-panel" aria-live="polite" style="padding: var(--space-lg);">
+            <!-- Populated by JS -->
+          </div>
+          <div class="figure-card">
+            <span class="kicker">16 WAKING HOURS ALLOCATION</span>
+            <h4 style="margin: 0 0 var(--space-xs); font-family: var(--font-headline); font-size: 1.05rem;">每日清醒時間分配結構（共 16 小時）</h4>
+            <div class="chart-box" style="min-height: 220px;">
+              <canvas id="scheduleChart" aria-label="傳教士每日時間分配橫條圖"></canvas>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Companionship, Rules & Language Purgatory -->
+      <div class="split-equal">
+        <div class="panel-card">
+          <span class="tag-chip is-error">DISCIPLINE · 生活戒律與同伴制</span>
+          <h3 class="panel-title" style="margin-top: var(--space-sm);">嚴格保護規範與「老鳥帶菜鳥」</h3>
+          <ul style="padding-left: 1.25rem; margin: 0; font-size: 0.93rem; line-height: 1.75; color: var(--on-surface);">
+            <li><strong>兩人同行同伴制：</strong>除了盥洗時間外幾乎形影不離，確保安全並互相督促。常由資深傳教士帶新人，或外籍與台灣本地傳教士搭檔。</li>
+            <li><strong>不定期區域調動：</strong>每數個月（約每六個月）由傳道部會長調動區域與同伴，通常搬家前 <strong>3 天</strong> 才接獲通知，藉此培養對不同台灣鄉鎮的適應力。</li>
+            <li><strong>智慧語飲食戒律：</strong>嚴禁菸、酒、毒品，亦<strong>不喝咖啡與台灣茶葉</strong>；受訪傳教士多視之為有益身心健康的自我選擇與保護。</li>
+            <li><strong>數位、娛樂與感情限制：</strong>禁止看電影、看電視與玩手機遊戲，僅能使用 LINE 聯絡慕道友、通話與查翻譯；任期內嚴禁約會或談戀愛，早期甚至限制一年僅能打兩通電話回家（母親節與聖誕節）。</li>
+          </ul>
+        </div>
+
+        <div class="phrase-box">
+          <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: var(--space-sm);">
+            <div>
+              <span class="tag-chip is-slate">LANGUAGE PURGATORY · 語言煉獄</span>
+              <h3 class="panel-title" style="margin-top: var(--space-xs); margin-bottom: 0;">每日 30 個單字與台灣街頭實戰</h3>
+            </div>
+            <button type="button" class="btn btn-gold" onclick="nextPhrase()">換一張傳教士語言卡</button>
+          </div>
+          <p style="font-size: 0.9rem; color: var(--on-surface-variant); margin: var(--space-sm) 0 0; line-height: 1.6;">
+            出發前於訓練中心（MTC）受訓約 2 個月後即飛抵台灣。傳道部發給每人一本 <strong>3,000 個常用中文單字本</strong>，要求每天背誦 30 個新單字，從注音符號與四聲學起，並在街頭對話中實戰演練。
+          </p>
+          <div class="phrase-display" id="phrase-display" aria-live="polite">
+            <!-- Populated by JS -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 04: 迷思解惑 -->
+    <section id="sec-myths" class="dossier-section reveal-item">
+      <div class="dossier-bar">
+        <div class="dossier-bar-left">
+          <span class="dossier-pill">SECTION 04</span>
+          <span class="dossier-meta">MYTH VS. FACT CHECKER</span>
+        </div>
+        <span class="dossier-meta">常見誤解與事實查證</span>
+      </div>
+
+      <div class="section-head-grid">
+        <div>
+          <h2 class="section-title">媒體刻板印象與日常誤解：直球拆解六大常見迷思</h2>
+          <p class="section-lead">
+            學術研究分析 2000 至 2006 年台灣主要報紙報導發現，台灣媒體對美國「摩門教」的報導高度聚焦在極端派「一夫多妻」與獵奇旅遊，而民間也常混淆神學定義或傳教動機。點選下方卡片，或用篩選器逐一查證真相。
+          </p>
+        </div>
+        <aside class="aside-box">
+          <h3 class="aside-box-title"><i data-lucide="shield-check" width="15" height="15"></i> 自我測驗模式</h3>
+          <p>
+            每張卡片預設先顯示常見傳言，您可以先思考自己的直覺印象，再點擊「揭曉事實查證」展開歷史文件與教義依據；也可以一鍵展開全部卡片。
+          </p>
+        </aside>
+      </div>
+
+      <div class="myth-toolbar">
+        <div class="btn-row" role="group" aria-label="迷思分類篩選">
+          <button type="button" class="btn is-active" id="myth-filter-all" onclick="filterMyths('all')">全部疑問 (6)</button>
+          <button type="button" class="btn" id="myth-filter-doctrine" onclick="filterMyths('doctrine')">教義與經典</button>
+          <button type="button" class="btn" id="myth-filter-history" onclick="filterMyths('history')">婚姻與歷史</button>
+          <button type="button" class="btn" id="myth-filter-mission" onclick="filterMyths('mission')">傳教與生活</button>
+        </div>
+        <div class="btn-row">
+          <button type="button" class="btn" id="btn-toggle-all-myths" onclick="toggleAllMyths()">全部展開查證</button>
+        </div>
+      </div>
+
+      <div class="myth-grid" id="myth-grid-container" aria-live="polite">
+        <!-- Populated by JS -->
+      </div>
+    </section>
+
+    <!-- SOURCES & METHODOLOGY FOOTER -->
+    <footer class="sources-footer">
+      <div class="dossier-bar" style="margin-bottom: var(--space-md);">
+        <div class="dossier-bar-left">
+          <span class="dossier-pill">SOURCES &amp; METHODOLOGY</span>
+          <span class="dossier-meta">本報告資料出處與研究限制說明</span>
+        </div>
+      </div>
+      <p style="font-size: 0.92rem; color: var(--on-surface-variant); max-width: 75ch; margin: 0;">
+        本專題彙整教會官方統計年報、同儕審查歷史研究、人類學田野觀察與台灣政府宗教調查，以交叉對比不同研究視角（包含教會內部敘事、傳教士第一手訪談與台灣媒體／宗教學外部批判）呈現客觀脈絡。所有數字皆依原資料時間切點標註（其中台灣信徒歷史曲線為 1958–2006 年公開文獻彙整，全球組織規模為 2025 年底官方統計暨 2026 年中期更新數據）。
+      </p>
+      <ol class="sources-list">
+        <li>2025 Statistical Report of The Church of Jesus Christ of Latter-day Saints（截至 2025 年 12 月 31 日統計暨 2026 年 7 月傳教士更新數據）。</li>
+        <li>John Hilton III，〈台灣的耶穌基督後期聖徒教會：前三年〉（<em>Mormon Historical Studies</em>，1956–1959 歷史考證）與〈台灣耶穌基督後期聖徒神學院與學院的歷史〉。</li>
+        <li>Richard Stamps，〈摩門教傳教士對台灣的文化影響〉（<em>BYU Studies</em>，人類學家暨前傳道部會長觀察）。</li>
+        <li>Chiung Hwang Chen，〈在台灣，但非台灣：原住民運動後耶穌基督後期聖徒教會的挑戰〉（<em>Dialogue: A Journal of Mormon Thought</em>，Vol. 41, No. 2）。</li>
+        <li>《台灣光華雜誌》，〈單車上的使徒──摩門教來台 50 年〉（2006 年專題報導）。</li>
+        <li>內政部委託研究，《94 年寺廟教會堂調查報告分析》；以及《2024 台灣教會普查報告》。</li>
+        <li>國立高雄師範大學碩士論文摘要，《耶穌基督後期聖徒教會終身教育理念與實踐》（高雄支聯會焦點團體訪談）。</li>
+        <li>「關於我們——耶穌基督後期聖徒教會」與「台灣教會資料和統計數字」官方繁體中文資訊；〈摩門教的真相〉常見問題整理；以及在台傳教士實地訪談紀錄（Gogo奶爸1家、Stopkiddinstudio、外國人在台傳教經驗紀錄）。</li>
+      </ol>
+    </footer>
+
+  </main>
+
+  <script>
+    // ==============================
+    // DATA DEFINITIONS (Backticks for all strings)
+    // ==============================
+
+    const DOCTRINES = [
+      {
+        tag: `信仰核心 · CHRIST-CENTERED`,
+        title: `01. 神愛世上兒女，以耶穌基督為信仰中心`,
+        body: `後期聖徒相信每位人類都是天父深愛的靈體兒女，而耶穌基督是神的兒子與世界的救主。教會的核心使命是邀請所有人跟從耶穌，透過信、悔改、洗禮與聖靈的恩賜，體驗唯有藉著基督才能獲得的持久喜樂。`,
+        quote: `「我們相信耶穌基督是神的兒子，是世界的救主。我們神學中有些獨特的部分，幫助我們更深入了解耶穌和祂的福音，但我們是基督的虔誠信徒。」—— 教會官方中文信仰說明`,
+        taiwanNote: `在台灣各分會主日崇拜中，每週固定舉行聖餐儀式紀念耶穌基督的贖罪犧牲，且聚會完全開放外界旁聽。`
+      },
+      {
+        tag: `永恆計畫 · PLAN OF HAPPINESS`,
+        title: `02. 永恆幸福計畫與「家庭永遠在一起」`,
+        body: `教會教導神為人類預備了跨越前生、今生與來生的「永恆幸福計畫」。與許多宗教視婚姻「直到死亡將我們分開」不同，後期聖徒相信家庭關係可以延續到永恆。透過在神聖聖殿中由神聖權柄執行的「印證」教儀，夫妻與父母子女能永永遠遠結合在一起。`,
+        quote: `「家庭導向是教會最鮮明的特色，課程與生活實踐皆環繞在改善婚姻關係、教養子女與鞏固家庭。」——《教會終身教育理念與實踐》高雄支聯會訪談研究`,
+        taiwanNote: `此觀念與台灣重視家庭倫理與宗族傳承的價值觀有深層共鳴，並延伸出積極保存祖先家譜的實踐。`
+      },
+      {
+        tag: `近代復興 · MODERN REVELATION`,
+        title: `03. 活著的先知、聖職權柄與持續啟示`,
+        body: `後期聖徒相信早期使徒離世後發生了大叛教，直到 1830 年神召喚先知約瑟·斯密復興原始教會組織與聖職權柄。今日教會由一位總會會長（被視為活著的先知）與十二使徒定額組帶領，相信神仍持續透過啟示指引教會因應現代世界的挑戰。`,
+        quote: `「隨著時代演進，教會對傳教年齡、聖殿建設或全球行政皆透過祈禱與啟示調整，例如 2012 年多馬·孟蓀會長宣布將男女傳教門檻分別調整為 18 歲與 19 歲。」`,
+        taiwanNote: `這種高度組織化且由總會一致領導的結構，使全球 451 個傳道部能維持統一的訓練品質與教義標準。`
+      },
+      {
+        tag: `生活實踐 · SELF-RELIANCE & EDUCATION`,
+        title: `04. 終身教育、自立原則與雙向學習`,
+        body: `在後期聖徒的觀念裡，教育是從前生延續到來生的永恆過程，任何良善優美的知識都值得學習。教會強調「自立原則」（Self-reliance），不僅鼓勵信徒追求屬靈成長，也重視財務穩定、品格教育、工作技能與解決問題的能力，並將學習者培育成能夠教導他人的「啟發者」。`,
+        quote: `「在台灣高雄支聯會舉辦的宗教教育週與婦女會課程中，弟兄姊妹共同學習婚姻溝通、理財自立與服務鄰人，實踐『新手—嫻熟』的互助成長模式。」`,
+        taiwanNote: `台灣雖無教會大學分校，但各地支會長年設有青少年「福音進修班」與大專「福音研究所」，累積深厚教育傳統。`
+      }
+    ];
+
+    const ERAS = [
+      {
+        name: `啟航與拓荒奠基 (1921–1956)`,
+        events: [
+          {
+            date: `1921.01.09`,
+            title: `麥基長老奉獻中華大地`,
+            desc: `十二使徒定額組大衛·奧·麥基長老在前往亞洲視察時，為中華大地祈禱並奉獻該地區作為宣講復興福音之處，成為教會在華人世界最早的歷史起點。`
+          },
+          {
+            date: `1955 年`,
+            title: `駐台美軍人員開啟聚會契機`,
+            desc: `韓戰與冷戰背景下，駐守台灣的美軍後期聖徒人員開始在台舉行主日聚會，並向香港的遠東南部傳道部反映台灣對福音傳播的潛力與需求。`
+          },
+          {
+            date: `1956.06.04`,
+            title: `首批四位傳教士搭「四川號」抵台`,
+            desc: `6 月 2 日四位曾於香港服務九個月的傳教士自港搭乘 S.S. Szechuen 輪船出發，歷經兩天航程於 6 月 4 日抵達台灣。初期租用大學教授夫婦全天十小時輪流授課苦練中文。`
+          },
+          {
+            date: `1956.10`,
+            title: `第二批增援與台北首個固定會眾`,
+            desc: `10 月 15 日再添四位傳教士抵台；同月台北建立本地會眾，每週約 35 人定期聚會（包含傳教士、美軍與台灣本地慕道友），並由陳木聰、邱弘雄等首批台灣人陸續受洗。`
+          }
+        ]
+      },
+      {
+        name: `環島拓殖與土地奉獻 (1957–1959)`,
+        events: [
+          {
+            date: `1957.08 — 09`,
+            title: `南下勘查與重大考驗`,
+            desc: `Fish、Kitchen 等傳教士與 Heaton 會長環島勘查中南部城市；同年經歷五二四事件政局動盪，以及早期傳教士 Keith Madsen 在台病逝的沉痛打擊，仍堅守宣教崗位。`
+          },
+          {
+            date: `1958.01.01`,
+            title: `學習台語並開拓台中、台南分會`,
+            desc: `傳道部指派四名傳教士專攻台語（Taiwanese），正式進駐台南與台中開展工作；8 月梁君盛受洗（日後成為首位台灣本地分會會長），台南亦有陳弟兄成為當地首位華人分會會長。`
+          },
+          {
+            date: `1958 年底`,
+            title: `本地教友累積至 286 人`,
+            desc: `全台灣已有 286 名本地後期聖徒成員，其中約三分之二居住於大台北地區，同時逐步建立婦女會組織與英語教學社區連結。`
+          },
+          {
+            date: `1959.06.01`,
+            title: `馬克·彼得森使徒正式奉獻台灣`,
+            desc: `首位訪問台灣的總會持有權柄人員——十二使徒馬克·彼得森長老抵台並祈禱奉獻台灣土地。年底全台已成立 8 個分會，45 名傳教士中已有 14 位台灣本地聖徒。`
+          }
+        ]
+      },
+      {
+        name: `經典漢譯與組織獨立 (1960–1979)`,
+        events: [
+          {
+            date: `1960 — 1962`,
+            title: `穩步跨越五百與八百人門檻`,
+            desc: `經歷初期慢速紮根，1960 年 4 月全台灣成員仍不到 500 人；兩年後的 1962 年成員數成長至 831 人，早期接觸高教育水準英語社群的策略逐漸見效。`
+          },
+          {
+            date: `1965.12.20`,
+            title: `中文版《摩爾門經》正式出版`,
+            desc: `歷經約八年的翻譯與校對工程，《摩爾門經》繁體中文版正式問世，大幅降低了一般台灣民眾理解核心教義與研讀經文的語言門檻。`
+          },
+          {
+            date: `1966 年`,
+            title: `台灣首座自建教堂落成`,
+            desc: `在本地菁英信徒與教會共同努力下，台北建成第一座正式聚會所（教堂），讓教會擺脫長期租借民宅或臨時場地的限制。`
+          },
+          {
+            date: `1971 & 1979`,
+            title: `台灣傳道部獨立與年均千人歸信`,
+            desc: `1971 年台灣正式自香港遠東南部傳道部獨立，成立專屬「台灣傳道部」；自 1979 年起，平均每年約有一千名台灣人受洗加入教會。`
+          }
+        ]
+      },
+      {
+        name: `深耕五十載與宗教版圖 (1980–2024)`,
+        events: [
+          {
+            date: `1996 年`,
+            title: `來台 40 週年：累計逾四千名傳教士`,
+            desc: `自 1956 年以來累計超過 4,000 名傳教士曾駐台服務，本地信徒達 22,000 人（當時全台人口約 2,100 萬），台北聖殿與多處支聯會架構完備。`
+          },
+          {
+            date: `2005 年（民國 94 年）`,
+            title: `內政部宗教調查：全台登記 64 間教會堂`,
+            desc: `據內政部《94 年寺廟教會堂調查報告分析》，全台 4,301 間登記教會（堂）中，摩門教佔 64 間（相較基督教 3,396 間、天主教 771 間），規模精實而密集。`
+          },
+          {
+            date: `2006 年`,
+            title: `來台 50 週年：信徒突破 45,000 人`,
+            desc: `至 2006 年底全台教友超過 45,000 人，在台服務傳教士約 480 人，全台不動產與教堂等資產估計逾新台幣 50 億元，成為台灣宗教景觀中極具辨識度的群體。`
+          },
+          {
+            date: `1990s — 2024`,
+            title: `東亞逆勢穩健與台灣教會大環境`,
+            desc: `研究指出 1990 年代起日本、南韓、香港的教會成長顯著放緩，但台灣維持相對穩健。對照《2024 台灣教會普查報告》反映的各地基督教會規模分級與城鄉分布差異，後期聖徒憑藉固定全球輪調傳教士人力與家庭社區連結，持續在台運作。`
+          }
+        ]
+      }
+    ];
+
+    const CULTURE_LENSES = {
+      impact: {
+        badge: `ANTHROPOLOGICAL OBSERVATION · 正面影響`,
+        title: `英語推廣、家譜保存與民間親善外交（Richard Stamps 觀察）`,
+        points: [
+          {
+            head: `1. 免費英語班與雙語家庭世代`,
+            text: `1960 年代台灣社會渴望學習英語，傳教士每週在教堂與公立學校提供大量免費會話課（如 1963 年在屏東每週授課 20 小時、在高雄組合唱團以英文歌教學），並協助扶輪社、學生與商旅處理英文書信。許多家庭因此培養出三代具備基礎英語能力的雙語世代。`
+          },
+          {
+            head: `2. 促成「中國家譜學會」與微縮膠卷保存`,
+            text: `雖然華人重視慎終追遠，但戰後台灣民間系統性家譜整理一度停滯。教會基於聖殿尋根教義，贊助台灣進行大規模微縮膠卷拍攝、家譜展覽與資料搶救，實質協助了「中國家譜學會」的成立，為後代保留珍貴家族史料。`
+          },
+          {
+            head: `3. 社區公益與美台民間親善大使`,
+            text: `傳教士定期參與榮總醫院協助病患洗澡、社區淨灘等無償服務；在台租屋、印刷與數千名青年的生活開銷也活絡本地經濟。許多返鄉傳教士日後進入美國政商與外交界（如前猶他州州長洪博培 Huntsman、達美樂董事長歐陽心諾），成為最了解台灣的國際友人。`
+          }
+        ]
+      },
+      tension: {
+        badge: `CRITICAL SOCIOLOGY · 在地挑戰`,
+        title: `「在台灣，但非台灣」的身份張力（Chiung Hwang Chen 研究）`,
+        points: [
+          {
+            head: `1. 難以擺脫的「美式外來宗教」標籤`,
+            text: `1950–60 年代教會因英語與美國文化光環吸引許多高學歷菁英，但 1987 年解嚴與本土化運動興起後，這種「美國性」反而成了雙面刃——部分台灣民眾甚至誤以為本地信徒「去美國教會是為了學英文或想變得像美國人」，使部分教友在職場上不敢輕易公開信仰。`
+          },
+          {
+            head: `2. 祭祖習俗與父權家族義務的衝突`,
+            text: `不同於天主教本色化後容許特定形式敬祖，後期聖徒雖然透過家譜事工與祖先連結，但在儀軌上將傳統燒香祭拜祖先視為偶像崇拜。在重視宗族延續的台灣家庭中，男性歸信者往往比女性面臨更大的家族壓力與兩難掙扎。`
+          },
+          {
+            head: `3. 台灣媒體的獵奇化與錯置報導`,
+            text: `分析 2000–2006 年台灣主要報紙共 77 篇相關報導發現：多數記者缺乏宗教學訓練，新聞極度聚焦美國基本教義派「一夫多妻」犯罪案件（如 Warren Jeffs）與猶他州神秘沙漠旅遊，導致主流後期聖徒教會在本地社會承受不必要的「邪教／異端」刻板印象。`
+          }
+        ]
+      }
+    };
+
+    const SCHEDULE_SLOTS = [
+      {
+        time: `06:30 – 08:00`,
+        title: `晨起祈禱、30 分鐘體能鍛鍊與早餐準備`,
+        tag: `DISCIPLINE · 身心預備`,
+        desc: `每天早上 6 點半（部分傳道部為 7 點）準時起床，先進行個人祈禱並運動 30 分鐘維持體力，隨後盥洗、吃早餐並換上筆挺的白襯衫與深色西裝褲（姊妹為端莊套裝）。因為兩年內每日都要外出步行或騎單車十小時，體力與儀容是極為重視的紀律。`,
+        fieldNote: `「嚴格的作息與清潔紀律，讓傳教士在街頭給台灣民眾留下乾淨、友善且有禮貌的深刻第一印象。」——《單車上的使徒》田野觀察`
+      },
+      {
+        time: `08:00 – 09:00`,
+        title: `一小時安靜的個人經文與教義研讀`,
+        tag: `PERSONAL STUDY · 靈性紮根`,
+        desc: `出門前最核心的沉澱時間。傳教士會單獨研讀《聖經》、《摩爾門經》、傳教教材《宣講我的福音》及《傳教士健康指南》，為當天可能遇到的信仰提問與個人靈性預作準備。`,
+        fieldNote: `教會相信唯有自己先對福音有真實見證與深入理解，才能真誠地與台灣民眾分享。`
+      },
+      {
+        time: `09:00 – 10:30`,
+        title: `同伴共同學習與 30–60 分鐘語言訓練`,
+        tag: `COMPANION & LANGUAGE · 同伴互助`,
+        desc: `兩位同伴坐下來互相分享早晨個人研讀的心得、演練當天要教導的福音課程，並利用 30 到 60 分鐘專注練習中文或台語。若是外籍新人搭配台灣本地同伴，這也是糾正聲調與學習在地俚語的黃金時段。`,
+        fieldNote: `傳道部提供 3,000 個常用單字本，規定每日背誦約 30 個新單字，並事先設計好白天要在街頭開口練習的句型。`
+      },
+      {
+        time: `10:30 – 17:00`,
+        title: `白天外出宣教：騎單車、街頭對話與家訪（含午餐 1 小時）`,
+        tag: `OUTREACH · 街頭實戰`,
+        desc: `騎上腳踏車進入負責的小區域，主動與好奇望向他們的路人微笑打招呼、發放小冊子、進行挨家挨戶拜訪（tracting），或依約拜訪慕道友與需要社區服務的家庭。中午保留約一小時用餐與短暫休息。`,
+        fieldNote: `1950 年代末期，台北巷弄裡常有 8、9 歲的台灣小孩跟著傳教士走，甚至學起他們的開場白幫傳教士向開門的鄰居介紹：「這兩位是從美國來的，帶來很特別的好消息！」`
+      },
+      {
+        time: `17:00 – 21:30`,
+        title: `晚餐（18:00 前完成）、免費英語班與晚間課程`,
+        tag: `COMMUNITY · 教學與陪伴`,
+        desc: `通常晚餐會在傍晚六點前吃完，以把握台灣上班族與學生下班放學後的晚間黃金時段。許多分會會在教堂舉辦免費英語會話班，或前往支持朋友的家裡進行福音討論，直到晚上九點或九點半才結束外勤。`,
+        fieldNote: `外籍傳教士普遍表示，語言和被拒絕是最困難的關卡；但台灣人極為親切友善，常讓他們在疲憊中深受感動。`
+      },
+      {
+        time: `21:30 – 22:30`,
+        title: `返家整理紀錄、向家人寫信（限準備日）與就寢`,
+        tag: `REST · 歸零休息`,
+        desc: `回到教會安排的合租公寓後，與同伴一起回顧當天接觸的人、更新教導進度與隔天計畫，並於晚上 10 點半準時熄燈就寢。週中不得看電視或玩手機遊戲，每週僅在固定「準備日（P-Day）」寄送電子郵件或書信給家人。`,
+        fieldNote: `「每天都累到倒頭就睡，但我們熱愛自己在做的事——因為你在這裡學會完全放下自己去愛陌生人。」—— 在台傳教士訪談`
+      }
+    ];
+
+    const PHRASES = [
+      {
+        tag: `街頭破冰第一句`,
+        zh: `你好！我們是耶穌基督後期聖徒教會的傳教士。`,
+        pinyin: `Nǐ hǎo! Wǒmen shì Yēsū Jīdū Hòuqī Shèngtú Jiàohuì de chuánjiàoshì.`,
+        note: `傳教士通常挑選在路口或公園好奇看著他們的人主動打招呼。胸前的中文名牌會寫著「某長老」或「某姊妹」，如果對方態度友善，才會進一步聊天。`
+      },
+      {
+        tag: `核心邀請與服務`,
+        zh: `你對家庭或永恆的幸福有興趣嗎？我們有免費英文課喔！`,
+        pinyin: `Nǐ duì jiātíng huò yǒnghéng de xìngfú yǒu xìngqù ma? Wǒmen yǒu miǎnfèi Yīngwén kè o!`,
+        note: `從 1960 年代至今，「免費英語會話班」一直是台灣民眾最常接觸教會的友善橋梁，教會亦尊重學員宗教意願，絕不因上英文課而強迫受洗。`
+      },
+      {
+        tag: `語言煉獄的日常`,
+        zh: `不好意思，我的中文還在學，可以請你再說一次嗎？`,
+        pinyin: `Bù hǎoyìsi, wǒ de Zhōngwén hái zài xué, kěyǐ qǐng nǐ zài shuō yīcì ma?`,
+        note: `受訓兩個月後便實戰上陣，外籍傳教士最怕遇到聲調混淆或台語對話；許多人靠著台灣同伴與夜市老闆的熱情糾正，半年後便能流利對談。`
+      },
+      {
+        tag: `面對婉拒的禮貌回應`,
+        zh: `沒關係，謝謝你的時間，祝你今天一切順利！`,
+        pinyin: `Méi guānxi, xièxie nǐ de shíjiān, zhù nǐ jīntiān yīqiè shùnlì!`,
+        note: `街頭被拒絕是每日家常便飯，傳道部特別訓練傳教士「學會如何優雅接受拒絕」，絕不糾纏路人，因為尊重個人選擇權是教義核心。`
+      }
+    ];
+
+    const MYTHS = [
+      {
+        id: `m1`,
+        category: `doctrine`,
+        catLabel: `教義與經典`,
+        question: `摩門教是「邪教」或「異端」嗎？他們算是基督徒嗎？`,
+        rumor: `坊間常流傳：「他們有另一本經書，跟傳統教會對三位一體的解釋不同，是不是異端或神秘邪教？」`,
+        verdict: `事實查證：屬於以耶穌基督為救主的基督信仰教會，並非封閉邪教。`,
+        answer: `後期聖徒誠摯相信耶穌基督是神的兒子與世界的救主，主日崇拜亦完全公開透明。之所以常被貼上負面標籤，主要有兩個原因：第一，在神格觀上教會不認同西元四世紀尼西亞信經的三位一體定義（相信天父、耶穌與聖靈是三位分開但目標合一的神格成員），因而與部分傳統基督新教派產生神學分歧；第二，台灣媒體常將美國脫離主流教會、實施封閉公社的「基本教義派」犯罪新聞與主流後期聖徒混為一談。教會尊重所有宗教信仰，傳教士也絕不強迫任何人入教。`
+      },
+      {
+        id: `m2`,
+        category: `history`,
+        catLabel: `婚姻與歷史`,
+        question: `加入教會之後，一個丈夫是不是可以娶好幾個老婆（一夫多妻）？`,
+        rumor: `許多台灣人一聽到摩門教的第一反應就是：「聽說你們猶他州還可以一夫多妻，娶好幾個太太？」`,
+        verdict: `事實查證：現行制度嚴格遵守一夫一妻制，一夫多妻已廢除超過一百三十年。`,
+        answer: `19 世紀教會早期在美國拓荒與迫害戰亂的特定歷史脈絡下，曾短暫實行過多重婚姻（教友常解釋當時有經濟能力者藉此照顧失去丈夫的寡婦與家庭）。然而，教會第四任總會會長惠福·伍（Wilford Woodruff）已於 1890 年正式發布《宣言》（Manifesto）宣告終止多重婚姻制度（註：少數中文部落格曾誤植為 1880 年並經讀者勘誤）。今日任何教友若涉入重婚，將立即被開除教籍；2000 年代台媒大量報導的 Warren Jeffs 等案件，實為百年多前早已與主流教會決裂的非法極端分支。`
+      },
+      {
+        id: `m3`,
+        category: `doctrine`,
+        catLabel: `教義與經典`,
+        question: `《摩爾門經》取代了《聖經》嗎？他們不讀《聖經》？`,
+        rumor: `常見誤解認為「摩門教只讀摩爾門經，不承認傳統基督教的聖經」。`,
+        verdict: `事實查證：兩部經文相輔相成，後期聖徒在家庭與教堂同樣頻繁研讀《聖經》。`,
+        answer: `教會《信條》第 8 條明確宣告：「我們信翻譯正確的聖經是神的話；我們也信摩爾門經是神的話。」兩者並非競爭或取代關係，而是發生地點不同：《聖經》記錄西亞與地中海地區神與人的立約；《摩爾門經：耶穌基督的另一部約書》則記錄古代美洲大陸人民與神的交往，以及基督復活後向美洲人民顯現教導的事蹟。好比同一位旅人在兩地寫下的日記，共同為耶穌基督作見證。`
+      },
+      {
+        id: `m4`,
+        category: `doctrine`,
+        catLabel: `教義與經典`,
+        question: `聖殿裡都在做什麼神秘儀式？屋頂的小金人是誰？`,
+        rumor: `有人經過台北金華街的聖殿時好奇：「為什麼一般人不能隨便進去？屋頂的小金人是在拜金牛犢嗎？」`,
+        verdict: `事實查證：聖殿專門進行神聖婚姻印證與祖先教儀；小金人是象徵傳揚福音的天使。`,
+        answer: `聖殿與每週日對外開放的一般教堂不同，是全教會最神聖的場所。每座新聖殿在奉獻啟用前都會舉辦「公開開放日」歡迎各界民眾參觀；奉獻之後僅限遵守誡命、領有聖殿推薦書的成員進入，用來舉行「永恆婚姻印證」與為已逝祖先進行代理洗禮等教儀。至於聖殿尖塔上的金色雕像，並非偶像崇拜對象，而是古代美洲先知與天使「摩羅乃」（Moroni）吹號角的造型，象徵《啟示錄》14 章 6 節中向萬國萬民傳揚永恆福音的天使。`
+      },
+      {
+        id: `m5`,
+        category: `mission`,
+        catLabel: `傳教與生活`,
+        question: `街上的外國傳教士是領高薪的「宗教推銷員」，還是政府間諜？`,
+        rumor: `路人常猜測：「他們穿西裝打領帶這麼專業，是不是有業績獎金、或靠這個拿台灣政府／美國補助？」`,
+        verdict: `事實查證：純粹自願且自費奉獻，毫無薪水與業績制度。`,
+        answer: `所有年輕傳教士都是自願申請，甚至自掏腰包儲蓄或由家人資助（部分人士誤解他們是為了來台免費學中文或找機會留學，其實他們在台兩年不得打工、不能就讀大學，每月僅領取約新台幣 9,000 元的基本生活費）。傳道部對傳教士沒有任何受洗「業績壓力」，他們之所以風雨無阻騎單車上街，是出於信仰見證、服務熱情，以及將兩年青春奉獻給神與陌生鄰人的個人承諾。`
+      },
+      {
+        id: `m6`,
+        category: `mission`,
+        catLabel: `傳教與生活`,
+        question: `為什麼連台灣烏龍茶和咖啡都不能喝？教規是不是強人所難？`,
+        rumor: `在手搖飲與茶文化盛行的台灣，許多人驚訝：「不菸不酒就算了，為什麼連健康的無糖綠茶和黑咖啡也不能喝？」`,
+        verdict: `事實查證：源自「智慧語」健康律法，傳教士視之為自我保護而非強迫。`,
+        answer: `1833 年教會領受名為《智慧語》（Word of Wisdom）的啟示，教導成員遠離菸、酒、烈酒及「熱飲」（現代教會明確界定為咖啡與茶葉製品，不含無咖啡因花草茶或溫開水）。在高度注重人際敬酒與泡茶寒暄的台灣文化中，這確實常讓新歸信者感到社交壓力；但在受訪傳教士看來，這套健康紀律讓他們遠離成癮物質，保有充沛精力面對每天十小時的戶外傳道，是一種出於自由意志的健康選擇。`
+      }
+    ];
+
+    // ==============================
+    // INTERACTIVE HANDLERS (Hoisted function declarations)
+    // ==============================
+
+    function selectNameMode(mode) {
+      const btnOff = document.getElementById('btn-name-official');
+      const btnNick = document.getElementById('btn-name-nickname');
+      const cardOff = document.getElementById('name-card-official');
+      const cardNick = document.getElementById('name-card-nickname');
+      if (!btnOff || !btnNick || !cardOff || !cardNick) return;
+
+      if (mode === 'official') {
+        btnOff.classList.add('is-active');
+        btnNick.classList.remove('is-active');
+        cardOff.classList.add('is-highlighted');
+        cardNick.classList.remove('is-highlighted');
+      } else {
+        btnNick.classList.add('is-active');
+        btnOff.classList.remove('is-active');
+        cardNick.classList.add('is-highlighted');
+        cardOff.classList.remove('is-highlighted');
+      }
+    }
+
+    function selectDoctrine(idx) {
+      const item = DOCTRINES[idx];
+      const panel = document.getElementById('doctrine-detail-panel');
+      if (!item || !panel) return;
+
+      for (let i = 0; i < DOCTRINES.length; i++) {
+        const tab = document.getElementById('doc-tab-' + i);
+        if (tab) {
+          if (i === idx) tab.classList.add('is-active');
+          else tab.classList.remove('is-active');
+        }
+      }
+
+      panel.innerHTML = `
+        <span class="tag-chip is-slate">${item.tag}</span>
+        <h4 style="font-family: var(--font-headline); font-size: 1.4rem; margin: var(--space-sm) 0 var(--space-md); line-height: 1.35;">${item.title}</h4>
+        <p style="margin: 0 0 var(--space-md); line-height: 1.7; color: var(--on-surface);">${item.body}</p>
+        <div class="doctrine-detail-quote">${item.quote}</div>
+        <p style="margin: 0; font-size: 0.9rem; color: var(--secondary); font-weight: 600;">台灣實踐觀察：${item.taiwanNote}</p>
+      `;
+    }
+
+    function selectEra(idx) {
+      const era = ERAS[idx];
+      const container = document.getElementById('timeline-events-container');
+      if (!era || !container) return;
+
+      for (let i = 0; i < ERAS.length; i++) {
+        const btn = document.getElementById('era-btn-' + i);
+        if (btn) {
+          if (i === idx) btn.classList.add('is-active');
+          else btn.classList.remove('is-active');
+        }
+      }
+
+      let html = ``;
+      for (let j = 0; j < era.events.length; j++) {
+        const ev = era.events[j];
+        html += `
+          <article class="milestone-card">
+            <span class="milestone-date">${ev.date}</span>
+            <h4 class="milestone-title">${ev.title}</h4>
+            <p class="milestone-desc">${ev.desc}</p>
+          </article>
+        `;
+      }
+      container.innerHTML = html;
+    }
+
+    function selectCultureLens(mode) {
+      const btnPos = document.getElementById('btn-impact-pos');
+      const btnTen = document.getElementById('btn-impact-ten');
+      const panel = document.getElementById('culture-lens-panel');
+      const data = CULTURE_LENSES[mode];
+      if (!btnPos || !btnTen || !panel || !data) return;
+
+      if (mode === 'impact') {
+        btnPos.classList.add('is-active');
+        btnTen.classList.remove('is-active');
+      } else {
+        btnTen.classList.add('is-active');
+        btnPos.classList.remove('is-active');
+      }
+
+      let listHtml = `
+        <span class="tag-chip ${mode === 'impact' ? 'is-positive' : 'is-error'}">${data.badge}</span>
+        <h4 style="font-family: var(--font-headline); font-size: 1.15rem; margin: var(--space-sm) 0 var(--space-md); line-height: 1.4;">${data.title}</h4>
+        <div style="display: flex; flex-direction: column; gap: var(--space-md);">
+      `;
+      for (let i = 0; i < data.points.length; i++) {
+        const pt = data.points[i];
+        listHtml += `
+          <div style="border-left: 2px solid var(--outline-variant); padding-left: var(--space-md);">
+            <strong style="display: block; font-size: 0.96rem; margin-bottom: 0.2rem; color: var(--on-surface);">${pt.head}</strong>
+            <p style="margin: 0; font-size: 0.9rem; color: var(--on-surface-variant); line-height: 1.65;">${pt.text}</p>
+          </div>
+        `;
+      }
+      listHtml += `</div>`;
+      panel.innerHTML = listHtml;
+    }
+
+    function selectSchedule(idx) {
+      const slot = SCHEDULE_SLOTS[idx];
+      const panel = document.getElementById('schedule-detail-panel');
+      if (!slot || !panel) return;
+
+      for (let i = 0; i < SCHEDULE_SLOTS.length; i++) {
+        const btn = document.getElementById('slot-btn-' + i);
+        if (btn) {
+          if (i === idx) btn.classList.add('is-active');
+          else btn.classList.remove('is-active');
+        }
+      }
+
+      panel.innerHTML = `
+        <div style="display: flex; justify-content: space-between; align-items: center; gap: var(--space-sm); flex-wrap: wrap;">
+          <span class="tag-chip is-slate">${slot.tag}</span>
+          <span style="font-family: var(--font-label); font-weight: 700; color: var(--secondary); font-size: 0.9rem;">${slot.time}</span>
+        </div>
+        <h4 style="font-family: var(--font-headline); font-size: 1.2rem; margin: var(--space-sm) 0 var(--space-sm); line-height: 1.4;">${slot.title}</h4>
+        <p style="margin: 0 0 var(--space-md); font-size: 0.93rem; line-height: 1.65; color: var(--on-surface);">${slot.desc}</p>
+        <div class="doctrine-detail-quote" style="margin: 0;">${slot.fieldNote}</div>
+      `;
+    }
+
+    let currentPhraseIdx = 0;
+    function renderPhrase(idx) {
+      const p = PHRASES[idx];
+      const box = document.getElementById('phrase-display');
+      if (!p || !box) return;
+      box.innerHTML = `
+        <span class="tag-chip">${p.tag} · ${idx + 1} / ${PHRASES.length}</span>
+        <p class="phrase-zh">${p.zh}</p>
+        <p class="phrase-pinyin">${p.pinyin}</p>
+        <p style="margin: 0; font-size: 0.88rem; color: var(--on-surface-variant); line-height: 1.6;">${p.note}</p>
+      `;
+    }
+
+    function nextPhrase() {
+      currentPhraseIdx = (currentPhraseIdx + 1) % PHRASES.length;
+      renderPhrase(currentPhraseIdx);
+    }
+
+    let activeMythFilter = 'all';
+    let revealedMyths = {};
+
+    function renderMyths() {
+      const container = document.getElementById('myth-grid-container');
+      if (!container) return;
+
+      let html = ``;
+      for (let i = 0; i < MYTHS.length; i++) {
+        const m = MYTHS[i];
+        if (activeMythFilter !== 'all' && m.category !== activeMythFilter) continue;
+        const isOpen = !!revealedMyths[m.id];
+
+        html += `
+          <article class="myth-card">
+            <div>
+              <div class="myth-header">
+                <span class="tag-chip is-slate">${m.catLabel}</span>
+                <span style="font-family: var(--font-label); font-size: 0.78rem; color: var(--on-surface-variant);">FAQ 0${i + 1}</span>
+              </div>
+              <h3 class="myth-question">${m.question}</h3>
+              <p class="myth-rumor" style="margin-top: var(--space-sm);">${m.rumor}</p>
+            </div>
+            <div>
+              <div class="myth-answer ${isOpen ? '' : 'is-hidden'}" id="myth-ans-${m.id}">
+                <span class="myth-verdict">${m.verdict}</span>
+                <p style="margin: 0;">${m.answer}</p>
+              </div>
+              <button type="button" class="btn ${isOpen ? 'is-active' : 'btn-gold'}" style="width: 100%; margin-top: var(--space-md);" onclick="toggleSingleMyth('${m.id}')">
+                ${isOpen ? '收起事實查證' : '揭曉事實查證'}
+              </button>
+            </div>
+          </article>
+        `;
+      }
+      container.innerHTML = html;
+      updateToggleAllButtonText();
+    }
+
+    function toggleSingleMyth(id) {
+      revealedMyths[id] = !revealedMyths[id];
+      renderMyths();
+    }
+
+    function filterMyths(cat) {
+      activeMythFilter = cat;
+      const cats = ['all', 'doctrine', 'history', 'mission'];
+      for (let i = 0; i < cats.length; i++) {
+        const btn = document.getElementById('myth-filter-' + cats[i]);
+        if (btn) {
+          if (cats[i] === cat) btn.classList.add('is-active');
+          else btn.classList.remove('is-active');
+        }
+      }
+      renderMyths();
+    }
+
+    function updateToggleAllButtonText() {
+      const btn = document.getElementById('btn-toggle-all-myths');
+      if (!btn) return;
+      let visibleCount = 0;
+      let openCount = 0;
+      for (let i = 0; i < MYTHS.length; i++) {
+        const m = MYTHS[i];
+        if (activeMythFilter !== 'all' && m.category !== activeMythFilter) continue;
+        visibleCount++;
+        if (revealedMyths[m.id]) openCount++;
+      }
+      btn.textContent = (visibleCount > 0 && openCount === visibleCount) ? `全部收起` : `全部展開查證`;
+    }
+
+    function toggleAllMyths() {
+      let visibleCount = 0;
+      let openCount = 0;
+      for (let i = 0; i < MYTHS.length; i++) {
+        const m = MYTHS[i];
+        if (activeMythFilter !== 'all' && m.category !== activeMythFilter) continue;
+        visibleCount++;
+        if (revealedMyths[m.id]) openCount++;
+      }
+      const shouldOpen = !(visibleCount > 0 && openCount === visibleCount);
+      for (let i = 0; i < MYTHS.length; i++) {
+        const m = MYTHS[i];
+        if (activeMythFilter === 'all' || m.category === activeMythFilter) {
+          revealedMyths[m.id] = shouldOpen;
+        }
+      }
+      renderMyths();
+    }
+
+    // ==============================
+    // CHARTS & INITIALIZATION
+    // ==============================
+    function initCharts() {
+      if (typeof Chart === 'undefined') return;
+      const styles = getComputedStyle(document.documentElement);
+      const cData1 = styles.getPropertyValue('--data-1').trim();
+      const cData2 = styles.getPropertyValue('--data-2').trim();
+      const cData3 = styles.getPropertyValue('--data-3').trim();
+      const cText = styles.getPropertyValue('--on-surface-variant').trim();
+      const cInk = styles.getPropertyValue('--on-surface').trim();
+      const cGrid = styles.getPropertyValue('--outline-variant').trim();
+      const cWhite = styles.getPropertyValue('--surface-container-low').trim();
+
+      const growthCanvas = document.getElementById('taiwanGrowthChart');
+      if (growthCanvas) {
+        new Chart(growthCanvas, {
+          type: 'line',
+          data: {
+            labels: [`1958年底`, `1960年4月`, `1962年`, `1996年(40週年)`, `2006年(50週年)`],
+            datasets: [{
+              label: `台灣本地教友累計人數`,
+              data: [286, 480, 831, 22000, 45000],
+              borderColor: cData1,
+              backgroundColor: cData1,
+              pointBackgroundColor: [cData1, cData1, cData1, cData2, cData2],
+              pointBorderColor: cWhite,
+              pointBorderWidth: 2,
+              pointRadius: 5.5,
+              borderWidth: 2.5,
+              tension: 0.22
+            }]
+          },
+          options: {
+            responsive: true,
+            maintainAspectRatio: false,
+            plugins: {
+              legend: { display: false },
+              tooltip: {
+                callbacks: {
+                  label: function(ctx) {
+                    const labels = [
+                      `286 人（約 2/3 居於台北）`,
+                      `少於 500 人（初期緩步紮根）`,
+                      `831 人（中文《摩爾門經》翻譯工程推進中）`,
+                      `22,000 人（累計逾 4,000 傳教士來台）`,
+                      `45,000+ 人（480 位傳教士駐台）`
+                    ];
+                    return labels[ctx.dataIndex] || ctx.parsed.y;
+                  }
+                }
+              }
+            },
+            scales: {
+              x: {
+                grid: { display: false },
+                ticks: { color: cText, font: { size: 11 } }
+              },
+              y: {
+                beginAtZero: true,
+                grid: { color: cGrid },
+                border: { color: cInk },
+                ticks: {
+                  color: cText,
+                  font: { size: 11 },
+                  callback: function(value) {
+                    return value.toLocaleString() + ` 人`;
+                  }
+                }
+              }
+            }
+          }
+        });
+      }
+
+      const schedCanvas = document.getElementById('scheduleChart');
+      if (schedCanvas) {
+        new Chart(schedCanvas, {
+          type: 'bar',
+          data: {
+            labels: [`外勤宣教與課程`, `個人與同伴／語言研讀`, `用餐與休憩準備`, `運動與睡前檢討`],
+            datasets: [{
+              label: `時數`,
+              data: [9.0, 2.5, 2.5, 2.0],
+              backgroundColor: [cData1, cData2, cGrid, cData3],
+              borderRadius: 2
+            }]
+          },
+          options: {
+            indexAxis: 'y',
+            responsive: true,
+            maintainAspectRatio: false,
+            plugins: {
+              legend: { display: false },
+              tooltip: {
+                callbacks: {
+                  label: function(ctx) {
+                    return ctx.parsed.x + ` 小時 / 日`;
+                  }
+                }
+              }
+            },
+            scales: {
+              x: {
+                beginAtZero: true,
+                max: 10,
+                grid: { color: cGrid },
+                ticks: {
+                  color: cText,
+                  callback: function(v) { return v + `h`; }
+                }
+              },
+              y: {
+                grid: { display: false },
+                ticks: { color: cInk, font: { size: 12 } }
+              }
+            }
+          }
+        });
+      }
+    }
+
+    function initRevealObserver() {
+      const items = document.querySelectorAll('.reveal-item');
+      if (!('IntersectionObserver' in window)) {
+        for (let i = 0; i < items.length; i++) items[i].classList.add('is-visible');
+        return;
+      }
+      const obs = new IntersectionObserver(function(entries) {
+        for (let i = 0; i < entries.length; i++) {
+          if (entries[i].isIntersecting) {
+            entries[i].target.classList.add('is-visible');
+            obs.unobserve(entries[i].target);
+          }
+        }
+      }, { threshold: 0.08 });
+      for (let i = 0; i < items.length; i++) obs.observe(items[i]);
+    }
+
+    document.addEventListener('DOMContentLoaded', function() {
+      selectDoctrine(0);
+      selectEra(0);
+      selectCultureLens('impact');
+      selectSchedule(0);
+      renderPhrase(0);
+      renderMyths();
+      initCharts();
+      initRevealObserver();
+      if (typeof lucide !== 'undefined' && lucide.createIcons) {
+        lucide.createIcons();
+      }
+    });
+  </script>
+</body>
+</html>
